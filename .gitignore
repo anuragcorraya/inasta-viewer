@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+session/
+downloads/
+media_cache/
+*.zip
+.env
